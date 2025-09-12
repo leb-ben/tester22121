@@ -1,0 +1,313 @@
+/* Font Awesome icons */
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(235, 21%, 11%);
+  --foreground: hsl(210, 40%, 98%);
+  --card: hsl(224, 71%, 4%);
+  --card-foreground: hsl(210, 40%, 98%);
+  --popover: hsl(224, 71%, 4%);
+  --popover-foreground: hsl(210, 40%, 98%);
+  --primary: hsl(173, 58%, 39%);
+  --primary-foreground: hsl(210, 40%, 98%);
+  --secondary: hsl(262, 83%, 58%);
+  --secondary-foreground: hsl(210, 40%, 98%);
+  --muted: hsl(215, 27%, 17%);
+  --muted-foreground: hsl(217, 10%, 64%);
+  --accent: hsl(215, 27%, 17%);
+  --accent-foreground: hsl(210, 40%, 98%);
+  --destructive: hsl(0, 100%, 50%);
+  --destructive-foreground: hsl(210, 40%, 98%);
+  --border: hsl(215, 27%, 17%);
+  --input: hsl(215, 27%, 17%);
+  --ring: hsl(173, 58%, 39%);
+  --chart-1: hsl(173, 58%, 39%);
+  --chart-2: hsl(262, 83%, 58%);
+  --chart-3: hsl(39, 84%, 56%);
+  --chart-4: hsl(125, 65%, 55%);
+  --chart-5: hsl(0, 84%, 60%);
+  --sidebar: hsl(224, 71%, 4%);
+  --sidebar-foreground: hsl(210, 40%, 98%);
+  --sidebar-primary: hsl(173, 58%, 39%);
+  --sidebar-primary-foreground: hsl(210, 40%, 98%);
+  --sidebar-accent: hsl(215, 27%, 17%);
+  --sidebar-accent-foreground: hsl(210, 40%, 98%);
+  --sidebar-border: hsl(215, 27%, 17%);
+  --sidebar-ring: hsl(173, 58%, 39%);
+  --font-sans: 'Inter', sans-serif;
+  --font-serif: 'Georgia', serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --radius: 0.5rem;
+  --shadow-2xs: 0px 2px 0px 0px hsl(202.8169, 89.1213%, 53.1373%, 0.00);
+  --shadow-xs: 0px 2px 0px 0px hsl(202.8169, 89.1213%, 53.1373%, 0.00);
+  --shadow-sm: 0px 2px 0px 0px hsl(202.8169, 89.1213%, 53.1373%, 0.00), 0px 1px 2px -1px hsl(202.8169, 89.1213%, 53.1373%, 0.00);
+  --shadow: 0px 2px 0px 0px hsl(202.8169, 89.1213%, 53.1373%, 0.00), 0px 1px 2px -1px hsl(202.8169, 89.1213%, 53.1373%, 0.00);
+  --shadow-md: 0px 2px 0px 0px hsl(202.8169, 89.1213%, 53.1373%, 0.00), 0px 2px 4px -1px hsl(202.8169, 89.1213%, 53.1373%, 0.00);
+  --shadow-lg: 0px 2px 0px 0px hsl(202.8169, 89.1213%, 53.1373%, 0.00), 0px 4px 6px -1px hsl(202.8169, 89.1213%, 53.1373%, 0.00);
+  --shadow-xl: 0px 2px 0px 0px hsl(202.8169, 89.1213%, 53.1373%, 0.00), 0px 8px 10px -1px hsl(202.8169, 89.1213%, 53.1373%, 0.00);
+  --shadow-2xl: 0px 2px 0px 0px hsl(202.8169, 89.1213%, 53.1373%, 0.00);
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+}
+
+.dark {
+  --background: hsl(235, 21%, 11%);
+  --foreground: hsl(210, 40%, 98%);
+  --card: hsl(224, 71%, 4%);
+  --card-foreground: hsl(210, 40%, 98%);
+  --popover: hsl(224, 71%, 4%);
+  --popover-foreground: hsl(210, 40%, 98%);
+  --primary: hsl(173, 58%, 39%);
+  --primary-foreground: hsl(210, 40%, 98%);
+  --secondary: hsl(262, 83%, 58%);
+  --secondary-foreground: hsl(210, 40%, 98%);
+  --muted: hsl(215, 27%, 17%);
+  --muted-foreground: hsl(217, 10%, 64%);
+  --accent: hsl(215, 27%, 17%);
+  --accent-foreground: hsl(210, 40%, 98%);
+  --destructive: hsl(0, 100%, 50%);
+  --destructive-foreground: hsl(210, 40%, 98%);
+  --border: hsl(215, 27%, 17%);
+  --input: hsl(215, 27%, 17%);
+  --ring: hsl(173, 58%, 39%);
+  --chart-1: hsl(173, 58%, 39%);
+  --chart-2: hsl(262, 83%, 58%);
+  --chart-3: hsl(39, 84%, 56%);
+  --chart-4: hsl(125, 65%, 55%);
+  --chart-5: hsl(0, 84%, 60%);
+  --sidebar: hsl(224, 71%, 4%);
+  --sidebar-foreground: hsl(210, 40%, 98%);
+  --sidebar-primary: hsl(173, 58%, 39%);
+  --sidebar-primary-foreground: hsl(210, 40%, 98%);
+  --sidebar-accent: hsl(215, 27%, 17%);
+  --sidebar-accent-foreground: hsl(210, 40%, 98%);
+  --sidebar-border: hsl(215, 27%, 17%);
+  --sidebar-ring: hsl(173, 58%, 39%);
+  --font-sans: 'Inter', sans-serif;
+  --font-serif: 'Georgia', serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --radius: 0.5rem;
+  --shadow-2xs: 0px 2px 0px 0px hsl(202.8169, 89.1213%, 53.1373%, 0.00);
+  --shadow-xs: 0px 2px 0px 0px hsl(202.8169, 89.1213%, 53.1373%, 0.00);
+  --shadow-sm: 0px 2px 0px 0px hsl(202.8169, 89.1213%, 53.1373%, 0.00), 0px 1px 2px -1px hsl(202.8169, 89.1213%, 53.1373%, 0.00);
+  --shadow: 0px 2px 0px 0px hsl(202.8169, 89.1213%, 53.1373%, 0.00), 0px 1px 2px -1px hsl(202.8169, 89.1213%, 53.1373%, 0.00);
+  --shadow-md: 0px 2px 0px 0px hsl(202.8169, 89.1213%, 53.1373%, 0.00), 0px 2px 4px -1px hsl(202.8169, 89.1213%, 53.1373%, 0.00);
+  --shadow-lg: 0px 2px 0px 0px hsl(202.8169, 89.1213%, 53.1373%, 0.00), 0px 4px 6px -1px hsl(202.8169, 89.1213%, 53.1373%, 0.00);
+  --shadow-xl: 0px 2px 0px 0px hsl(202.8169, 89.1213%, 53.1373%, 0.00), 0px 8px 10px -1px hsl(202.8169, 89.1213%, 53.1373%, 0.00);
+  --shadow-2xl: 0px 2px 0px 0px hsl(202.8169, 89.1213%, 53.1373%, 0.00);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+  }
+}
+
+/* Red Team Automation Platform Specific Styles */
+.vulnerability-critical { 
+  background: linear-gradient(135deg, hsl(0, 84%, 60%, 0.1) 0%, hsl(0, 84%, 60%, 0.05) 100%);
+  border-left: 4px solid hsl(0, 84%, 60%);
+}
+
+.vulnerability-high { 
+  background: linear-gradient(135deg, hsl(15, 100%, 62%, 0.1) 0%, hsl(15, 100%, 62%, 0.05) 100%);
+  border-left: 4px solid hsl(15, 100%, 62%);
+}
+
+.vulnerability-medium { 
+  background: linear-gradient(135deg, hsl(39, 84%, 56%, 0.1) 0%, hsl(39, 84%, 56%, 0.05) 100%);
+  border-left: 4px solid hsl(39, 84%, 56%);
+}
+
+.vulnerability-low { 
+  background: linear-gradient(135deg, hsl(125, 65%, 55%, 0.1) 0%, hsl(125, 65%, 55%, 0.05) 100%);
+  border-left: 4px solid hsl(125, 65%, 55%);
+}
+
+.code-block {
+  background: hsl(224, 71%, 4%);
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  border: 1px solid var(--border);
+}
+
+.severity-badge {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.375rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.severity-critical { 
+  background: hsl(0, 84%, 60%); 
+  color: white; 
+}
+
+.severity-high { 
+  background: hsl(15, 100%, 62%); 
+  color: white; 
+}
+
+.severity-medium { 
+  background: hsl(39, 84%, 56%); 
+  color: black; 
+}
+
+.severity-low { 
+  background: hsl(125, 65%, 55%); 
+  color: black; 
+}
+
+.scan-progress {
+  background: linear-gradient(90deg, hsl(173, 58%, 39%) 0%, hsl(262, 83%, 58%) 100%);
+  background-size: 200% 100%;
+  animation: shimmer 2s infinite;
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.floating-panel {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 9999;
+  max-width: 95vw;
+  max-height: 90vh;
+  overflow: hidden;
+}
+
+.minimized-icon {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 10000;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, hsl(173, 58%, 39%) 0%, hsl(262, 83%, 58%) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 10px 25px hsl(0, 0%, 0%, 0.3);
+  transition: all 0.3s ease;
+}
+
+.minimized-icon:hover {
+  transform: scale(1.1);
+  box-shadow: 0 15px 35px hsl(0, 0%, 0%, 0.4);
+}
+
+.tab-active {
+  background: linear-gradient(135deg, hsl(173, 58%, 39%) 0%, hsl(262, 83%, 58%) 100%);
+  color: white;
+}
+
+.scan-animation {
+  position: relative;
+  overflow: hidden;
+}
+
+.scan-animation::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, hsl(173, 58%, 39%, 0.3), transparent);
+  animation: scan 2s infinite;
+}
+
+@keyframes scan {
+  0% { left: -100%; }
+  100% { left: 100%; }
+}
+
+/* Scrollbar styling for dark theme */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: hsl(215, 27%, 17%);
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(217, 10%, 64%);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(173, 58%, 39%);
+}
+
+/* Loading animations */
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.animate-pulse {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Form focus states */
+input:focus, textarea:focus, select:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px hsl(173, 58%, 39%);
+}
+
+/* Button hover effects */
+button:hover {
+  transition: all 0.2s ease-in-out;
+}
+
+/* Vulnerability severity color mappings for consistency */
+.border-l-critical {
+  border-left-color: hsl(0, 84%, 60%);
+}
+
+.border-l-high {
+  border-left-color: hsl(15, 100%, 62%);
+}
+
+.border-l-medium {
+  border-left-color: hsl(39, 84%, 56%);
+}
+
+.border-l-low {
+  border-left-color: hsl(125, 65%, 55%);
+}
+
+/* Text selection styling */
+::selection {
+  background: hsl(173, 58%, 39%, 0.3);
+  color: hsl(210, 40%, 98%);
+}
+
+/* Toast notification positioning */
+.toaster {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 10001;
+}
